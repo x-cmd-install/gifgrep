@@ -48,12 +48,12 @@ Total: **13,412** lines of code across **131** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 2 | 6 | 0 | 0 | 0 | 6 |
-| 90d | 2026-09-13 | 5 | 16 | 0 | 0 | 0 | 16 |
-| last180d | 2026-06-15 | 9 | 34 | 0 | 2 | 0 | 44 |
-| 360d | 2025-12-17 | 15 | 36 | 0 | 5 | 0 | 151 |
-| last720d | 2024-12-22 | 15 | 36 | 0 | 5 | 0 | 151 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 2 | 6 | 0 | 0 | 0 | 3 |
+| 90d | 2026-09-14 | 5 | 13 | 0 | 0 | 0 | 10 |
+| last180d | 2026-06-16 | 9 | 34 | 0 | 2 | 0 | 44 |
+| 360d | 2025-12-18 | 15 | 36 | 0 | 5 | 0 | 151 |
+| last720d | 2024-12-23 | 15 | 36 | 0 | 5 | 0 | 151 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for gifgrep lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T13:28:52Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T11:24:57Z._
